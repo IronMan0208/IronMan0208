@@ -73,7 +73,7 @@ Python & SQL
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight" />
 
 <img width="49%" src="https://streak-stats.demolab.com?user=IronMan0208&theme=tokyonight&hide_border=true" />
 
@@ -83,7 +83,7 @@ Python & SQL
 
 <div align="center">
 
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IronMan0208&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+<img width="50%" src="(https://github-stats-extended.vercel.app/api/top-langs/?username=IronMan0208&layout=compact&theme=tokyonight" />
 
 </div>
 
