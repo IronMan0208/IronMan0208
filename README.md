@@ -1,4 +1,4 @@
-<!-- Top Banner -->
+<!-- Profile Banner -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=200&section=header&text=Ajay%20Kumar&fontSize=40&fontColor=ffffff" width="100%" />
@@ -7,66 +7,97 @@
 <h2 align="center">👋 Hello, I'm Ajay Kumar</h2>
 
 <p align="center">
-  A passionate developer exploring <strong>Python</strong>, <strong>Data Science</strong>, <strong>Android Development</strong>, and <strong>Modern Web Technologies</strong>.
+  Aspiring Software Developer | Data Science & Analytics | Android Developer
+</p>
+
+<p align="center">
+  Building projects, learning new technologies, and improving every day.
 </p>
 
 🚀 About Me
 
-💻 Exploring Web Development with HTML, CSS, JavaScript and TypeScript.
+🎓 BCA Final Year Student
 
-📊 Interested in Data Science, Data Analytics and Machine Learning.
+💻 Exploring Software Development and Data Analytics
 
-📱 Building Android projects using Kotlin and Jetpack Compose.
+📊 Interested in Python, SQL, Data Science & Machine Learning
 
-🧠 Practicing coding and problem-solving.
+📱 Android Development with Kotlin & Jetpack Compose
 
-💬 Ask me about Python, SQL, Kotlin, Jetpack Compose, Java and JavaScript.
+🌐 Currently learning Frontend Development
 
-📢 Sharing my learning journey on LinkedIn.
+🧠 Practicing problem-solving and improving coding skills
 
-🧰 Tools & Technologies
+💼 Data Science & Analytics Intern at Krutrim Insights
+
+📢 Connect with me on LinkedIn
+
+📚 Currently Learning
+
+HTML5 & Semantic HTML
+
+CSS3 & Responsive Web Design
+
+JavaScript
+
+TypeScript
+
+Data Analytics
+
+Python & SQL
+
+🧰 Skills & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,kotlin,java,cpp,c,js,html,css,ts,git,github,androidstudio,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cpp,c,js,ts,html,css,git,github,vscode,androidstudio" />
 </p>
 
-<p align="center">   <img src="https://skillicons.dev/icons?i=sqlite,mysql,mongodb" /> </p>
-
-<p align="center">   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>   <img src="https://img.shields.io/badge/Matplotlib-008080?style=for-the-badge&logo=python&logoColor=white"/>   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/> </p>
-
-📈 GitHub Stats
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,figma,bootstrap" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IronMan0208&theme=tokyonight" width="49%" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-008080?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</p>
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" />
+</p>
+
+🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=IronMan0208&theme=tokyonight" />
 </p>
 
 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IronMan0208&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IronMan0208&layout=compact&theme=tokyonight&langs_count=10" />
+</p>
+
+📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IronMan0208&theme=react-dark&hide_border=true&area=true&custom_title=My%20GitHub%20Contribution%20Activity" width="100%" />
 </p>
 
 🐍 GitHub Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IronMan0208/IronMan0208/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IronMan0208/IronMan0208/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/IronMan0208/IronMan0208/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
-
-📊 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IronMan0208&theme=react-dark&hide_border=true&area=true&custom_title=Total%20Contribution%20Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/IronMan0208/IronMan0208/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
 
 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=IronMan0208&theme=tokyonight&no-bg=true&no-frame=true&margin-w=8" />
+  <img src="https://github-profile-trophy.vercel.app/?username=IronMan0208&theme=tokyonight&no-frame=true&margin-w=8&column=4" />
 </p>
 
 🌐 Let's Connect
@@ -81,6 +112,10 @@
   <a href="https://github.com/IronMan0208">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
 </p>
 
 <p align="center">
