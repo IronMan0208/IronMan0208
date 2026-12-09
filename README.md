@@ -66,15 +66,26 @@ Python & SQL
 
 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" />
-</p>
 
-🔥 GitHub Streak
+<!-- GitHub Statistics -->
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=IronMan0208&theme=tokyonight" />
-</p>
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=IronMan0208&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=IronMan0208&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<h2 align="center">💻 Most Used Languages</h2>
+
+<div align="center">
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IronMan0208&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+
+</div>
 
 💻 Most Used Languages
 
